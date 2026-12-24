@@ -66,7 +66,7 @@
 
 Aligned News is an AI-native intelligence and news platform that synthesizes AI-powered briefings from 63 curated X lists tracking 100,000+ accounts in AI, tech, and science, and publishes Stories, Signals, Reports, and Bundles via web, REST API, and a downloadable MCP server for AI tools like Claude, Cursor, and Windsurf.
 
-**Areas:** Artificial Intelligence · News · MCP · Signals
+**Areas:** Artificial Intelligence · News · MCP · Signals · Newsletter · AI · Media
 
 ## Aligned News on APIs.io
 
@@ -93,15 +93,26 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Aligned News Agentic Access](https://apis.io/agentic-access/aligned-news/aligned-news-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (16)
 
 The data models the API reads and writes.
 
 - [Bundle](https://apis.io/schemas/aligned-news/aligned-news-bundle/)
+- [BundleListResponse](https://apis.io/schemas/aligned-news/aligned-news-bundle-list-response/)
+- [BundleResponse](https://apis.io/schemas/aligned-news/aligned-news-bundle-response/)
+- [NewsFeedResponse](https://apis.io/schemas/aligned-news/aligned-news-news-feed-response/)
 - [Report](https://apis.io/schemas/aligned-news/aligned-news-report/)
+- [ReportListResponse](https://apis.io/schemas/aligned-news/aligned-news-report-list-response/)
+- [ReportResponse](https://apis.io/schemas/aligned-news/aligned-news-report-response/)
+- [SearchResponse](https://apis.io/schemas/aligned-news/aligned-news-search-response/)
 - [Section](https://apis.io/schemas/aligned-news/aligned-news-section/)
+- [SectionListResponse](https://apis.io/schemas/aligned-news/aligned-news-section-list-response/)
 - [Signal](https://apis.io/schemas/aligned-news/aligned-news-signal/)
+- [SignalListResponse](https://apis.io/schemas/aligned-news/aligned-news-signal-list-response/)
+- [SignalResponse](https://apis.io/schemas/aligned-news/aligned-news-signal-response/)
 - [Story](https://apis.io/schemas/aligned-news/aligned-news-story/)
+- [StoryListResponse](https://apis.io/schemas/aligned-news/aligned-news-story-list-response/)
+- [StoryResponse](https://apis.io/schemas/aligned-news/aligned-news-story-response/)
 
 #### JSON Structure (5)
 
@@ -167,11 +178,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Aligned News Authentication](https://apis.io/security/aligned-news/aligned-news-authentication/)
 - [Aligned News Domain Security](https://apis.io/security/aligned-news/aligned-news-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Aligned News Plans Pricing](https://apis.io/plans/aligned-news/aligned-news-plans-pricing/)
+- [Aligned News Price Estimates](https://apis.io/plans/aligned-news/aligned-news-price-estimates/)
 
 #### Rate limits (1)
 
@@ -196,18 +208,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 57.7 |
+| Contract quality | 64.8 |
 | Contract governance | 9.8 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 55.3 |
+| Access clarity | 51.1 |
 
-**Agent readiness 25.8** — agent-aware
+**Agent readiness 31.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -217,7 +229,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -232,8 +244,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aligned-news/](https://apis.io/providers/aligned-news/).
 
